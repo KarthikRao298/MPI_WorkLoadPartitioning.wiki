@@ -2,6 +2,11 @@
                          scheduler to perform numerical integration
 # dynamic_sched.cpp -----:Implementation of master-worker scheduler
 # static_sched.cpp  -----:Implementation of a static scheduler
+
+# advnc_sched_plots.png -----:Screen shot of the speedup plot generated for advanced scheduler
+# dynamic_sched_plots.png -----:Screen shot of the speedup plot generated for master-worker/dynamic scheduler
+# static_sched_plots.png -----:Screen shot of the speedup plot generated for static scheduler
+
 # params.sh -----:Script to load the various parameters required for running on the cluster
 # params_dynamic.sh -----:Script to load the various parameters required for dynamic scheduler to run on the cluster
 # plot_advnc.sh -----:Script to plot speedup of advanced master-worker scheduler
