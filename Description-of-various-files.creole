@@ -1,0 +1,20 @@
+# advnc_sched.cpp -----:Implementation of a advanced version of master-worker 
+                         scheduler to perform numerical integration
+# dynamic_sched.cpp -----:Implementation of master-worker scheduler
+# static_sched.cpp  -----:Implementation of a static scheduler
+# params.sh -----:Script to load the various parameters required for running on the cluster
+# params_dynamic.sh -----:Script to load the various parameters required for dynamic scheduler to run on the cluster
+# plot_advnc.sh -----:Script to plot speedup of advanced master-worker scheduler
+# plot_dynamic.sh -----:Script to plot speedup of master-worker scheduler
+# plot_static.sh -----:Script to plot speedup of static scheduler
+# qHeatStrong.sh -----:Script to execute advanced master-worker scheduling on cluster
+# queue_dynamic.sh -----:Script to queue the master-worker scheduling on cluster
+# queue_sequential.sh -----:Script to queue the sequential execution of numerical integration on the cluster
+# queue_static.sh -----:Script to queue the strong & weak scaling of static scheduling on cluster
+# run_advnc.sh -----:Script to execute advanced master-worker scheduling
+# run_dynamic.sh -----:Script to execute dynamic scheduling of numerical integration
+# run_sequential.sh -----:Script to execute sequential numerical integration code
+# run_static.sh -----:Script to execute static scheduling of numerical integration
+
+
+
